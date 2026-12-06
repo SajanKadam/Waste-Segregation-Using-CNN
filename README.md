@@ -130,5 +130,5 @@ Waste-Segregation-Using-CNN/
 
 Sajan Kadam
 
-GitHub: https://github.com/sajan_kadam
+GitHub: https://github.com/SajanKkadam
 
